@@ -51,8 +51,6 @@ Run this project locally on your machine by following these steps:
 - [Node.js](https://nodejs.org/) (v18 or higher recommended)
 - `npm` or `yarn`
 
-### Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+
+
