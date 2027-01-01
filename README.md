@@ -14,3 +14,4 @@ A modern, high-performance **3D interactive portfolio** showcasing expertise in 
 </div>
 
 ---
+<img width="1912" height="895" alt="image" src="https://github.com/user-attachments/assets/bf90200a-18a6-4697-869b-698693c0a94f" />
